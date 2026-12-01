@@ -2,39 +2,16 @@ import 'package:dimensions_theme/src/dimensions_theme.dart';
 import 'package:dimensions_theme/src/edge_insets_utils.dart';
 import 'package:dimensions_theme/src/radius_utils.dart';
 import 'package:dimensions_theme/src/space_widgets.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
-enum Spaces with SpaceDimensionsMixin {
-  xxl,
-  xl,
-  l,
-  md,
-  s,
-  xs,
-  xxs,
-}
+enum Spaces with SpaceDimensionsMixin { xxl, xl, l, md, s, xs, xxs }
 
-enum Paddings {
-  xxl,
-  xl,
-  l,
-  md,
-  s,
-  xs,
-  xxs,
-  screen,
-}
+enum Paddings { xxl, xl, l, md, s, xs, xxs, screen }
 
-enum Radii {
-  l,
-  md,
-  s,
-}
+enum Radii { l, md, s }
 
 class App extends StatelessWidget {
-  const App({
-    super.key,
-  });
+  const App({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -65,7 +42,7 @@ class App extends StatelessWidget {
             Radii.l: 14,
             Radii.md: 10,
             Radii.s: 8,
-          })
+          }),
         ],
       ),
       home: Scaffold(
@@ -82,7 +59,7 @@ class App extends StatelessWidget {
                   // borderRadius: context.borderRadius.circular(Radii.l),
                 ),
                 child: const Space(Spaces.l),
-              )
+              ),
             ],
           ),
         ),

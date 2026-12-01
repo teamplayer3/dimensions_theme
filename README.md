@@ -1,6 +1,8 @@
 # 📏 dimensions_theme
 dimensions_theme provides a theme extension to easily define and access app dimensions such as blank spaces, padding, border radius, and other dimensions within the Flutter theme.
 
+> **Requirements:** Flutter >= 3.47 and [`material_ui`](https://pub.dev/packages/material_ui). `DimensionsTheme` is a `material_ui` `ThemeExtension`, so your app must build its `Theme`/`ThemeData` from `package:material_ui/material_ui.dart` (not the deprecated `package:flutter/material.dart`).
+
 
 ## Define your dimensions
 

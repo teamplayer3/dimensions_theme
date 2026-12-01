@@ -1,3 +1,9 @@
+## 0.2.0
+- **Breaking** Migrate to Flutter 3.50.1: Material is now consumed from the standalone `material_ui` package instead of the deprecated `package:flutter/material.dart`. Apps must use `material_ui`'s `Theme`/`ThemeData` to register `DimensionsTheme`.
+- **Breaking** Minimum SDK is now Dart 3.13 / Flutter 3.47.
+- Padding, radius and space utilities now depend only on `package:flutter/widgets.dart`.
+- Bump `flutter_lints` to ^6.0.0, add widget tests.
+
 ## 0.1.1
 - **Breaking** rename `Dimensions` theme extension into `DimensionsTheme`, as `Dimensions` is often desirable as the name for the enum that holds dimension tokens
 

@@ -1,24 +1,15 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 import 'dimensions_theme.dart';
 
 enum _SpaceDirection { height, width, both }
 
 class Space extends StatelessWidget {
-  const Space(
-    this.token, {
-    super.key,
-  }) : _dir = _SpaceDirection.both;
+  const Space(this.token, {super.key}) : _dir = _SpaceDirection.both;
 
-  const Space.w(
-    this.token, {
-    super.key,
-  }) : _dir = _SpaceDirection.width;
+  const Space.w(this.token, {super.key}) : _dir = _SpaceDirection.width;
 
-  const Space.h(
-    this.token, {
-    super.key,
-  }) : _dir = _SpaceDirection.height;
+  const Space.h(this.token, {super.key}) : _dir = _SpaceDirection.height;
 
   final Object token;
   final _SpaceDirection _dir;
@@ -38,14 +29,14 @@ class Space extends StatelessWidget {
         size = Size(space, space);
         break;
     }
-    return SizedBox.fromSize(
-      size: size,
-    );
+    return SizedBox.fromSize(size: size);
   }
 }
 
 mixin SpaceDimensionsMixin on Enum {
   Widget call() => Space(this);
-  Widget Function() get h => () => Space.h(this);
-  Widget Function() get w => () => Space.w(this);
+  Widget Function() get h =>
+      () => Space.h(this);
+  Widget Function() get w =>
+      () => Space.w(this);
 }

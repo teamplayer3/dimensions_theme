@@ -1,5 +1,5 @@
 import 'package:dimensions_theme/dimensions_theme.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 enum Dimension with SpaceDimensionsMixin {
   largest,
@@ -34,9 +34,7 @@ void main() {
 }
 
 class DimensionsThemeExample extends StatelessWidget {
-  const DimensionsThemeExample({
-    super.key,
-  });
+  const DimensionsThemeExample({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -164,9 +162,10 @@ class DimensionsThemeExample extends StatelessWidget {
                 ),
                 Space(Dimension.largest),
                 Outlined(
-                    radius: Dimension.larger,
-                    width: Dimension.larger,
-                    child: Space(Dimension.larger)),
+                  radius: Dimension.larger,
+                  width: Dimension.larger,
+                  child: Space(Dimension.larger),
+                ),
                 Space(Dimension.larger),
                 Outlined(
                   radius: Dimension.large,
@@ -207,12 +206,7 @@ class DimensionsThemeExample extends StatelessWidget {
 }
 
 class Outlined extends StatelessWidget {
-  const Outlined({
-    super.key,
-    required this.child,
-    this.width,
-    this.radius,
-  });
+  const Outlined({super.key, required this.child, this.width, this.radius});
 
   final Widget child;
   final Dimension? width;
@@ -236,10 +230,7 @@ class Outlined extends StatelessWidget {
 }
 
 class OutlinedPadding extends StatelessWidget {
-  const OutlinedPadding({
-    super.key,
-    required this.padding,
-  });
+  const OutlinedPadding({super.key, required this.padding});
 
   final EdgeInsetsGeometry padding;
 
