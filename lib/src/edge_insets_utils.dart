@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 import 'dimensions_theme.dart';
 
@@ -8,17 +8,10 @@ class EdgeInsetsOf {
   final BuildContext context;
 
   EdgeInsets all(Object dimension) {
-    return EdgeInsets.all(
-      DimensionsTheme.of(context).get(dimension),
-    );
+    return EdgeInsets.all(DimensionsTheme.of(context).get(dimension));
   }
 
-  EdgeInsets only({
-    Object? left,
-    Object? top,
-    Object? right,
-    Object? bottom,
-  }) {
+  EdgeInsets only({Object? left, Object? top, Object? right, Object? bottom}) {
     final theme = DimensionsTheme.of(context);
     return EdgeInsets.only(
       left: left != null ? theme.get(left) : 0,
@@ -28,10 +21,7 @@ class EdgeInsetsOf {
     );
   }
 
-  EdgeInsets symmetric({
-    Object? vertical,
-    Object? horizontal,
-  }) {
+  EdgeInsets symmetric({Object? vertical, Object? horizontal}) {
     final theme = DimensionsTheme.of(context);
     return EdgeInsets.symmetric(
       vertical: vertical != null ? theme.get(vertical) : 0,
